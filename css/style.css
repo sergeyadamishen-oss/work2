@@ -1,0 +1,10 @@
+.wrapper__logo-pic {
+  width: 80px;              
+  height: 80px;
+  border-radius: 50%;       
+  border: 3px solid #002855;
+  background-color: #ffffff;
+  padding: 10px;            
+  object-fit: contain;      
+  display: block;
+}
